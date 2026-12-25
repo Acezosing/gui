@@ -4664,14 +4664,13 @@ do
 				end
 
 				Items["MainFrame"] = Library:Create("Frame", {
-    Name = "\0",
-    Parent = Library.Holder.Instance,
-    AnchorPoint = Vector2.new(0.5, 0.5),
-    Position = UDim2.new(0.5, 0, 0.5, 0),
-    Size = UDim2.new(0, 684, 0, 616),
-    BorderSizePixel = 0,
-    BackgroundColor3 = Library.Theme["Background"]
-}):AddToTheme({BackgroundColor3 = 'Background'})
+					Name = "\0",
+					Parent = Library.Holder.Instance,
+					AnchorPoint = Vector2.new(0.5, 0.5),
+					Position = UDim2.new(0.5, 0, 0.5, 0),
+					Size = UDim2.new(0, 684, 0, 616),
+					BorderSizePixel = 0,
+					BackgroundColor3 = Library.Theme["Background"]
 				}):AddToTheme({BackgroundColor3 = 'Background'})
 
 				Items["MainFrame"]:MakeDraggable()
