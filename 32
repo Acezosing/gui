@@ -1916,7 +1916,7 @@ Library = {
 
 	local ConsoleWindow = {
 		Name = Params.Name or Params.name or "Console",
-		Size = Params.Size or Params.size or UDim2.new(0, 420, 0, 385),
+		Size = Params.Size or Params.size or UDim2.fromOffset(420, 494),
 		Position = Params.Position or Params.position or UDim2.new(0, 380, 0, 150),
 		Items = { },
 		EntryCount = 0,
@@ -10522,7 +10522,7 @@ Library = {
 		Parent = Library.Holder.Instance,
 		Visible = Params.Visible or false,
 		Position = UDim2.fromOffset(340, 150),
-		Size = UDim2.fromOffset(340, 370),
+		Size = UDim2.fromOffset(340, 442),
 		BorderSizePixel = 0,
 		BackgroundColor3 = Library.Theme["Background"]
 		}):AddToTheme({BackgroundColor3 = 'Background'})
