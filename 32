@@ -11496,9 +11496,4 @@ end
 end
 
 getgenv().Library = Library
-local Window = Library:Window({
-    Name = "ACE",
-    Size = UDim2.fromOffset(684, 616)
-})
-Window:InitSettings()
-return Library, Window
+return Library
